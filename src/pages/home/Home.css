@@ -1,0 +1,20 @@
+.main-bg {
+  min-height: 100vh; /* Sayfanın tamamını kaplasın */
+  width: 100%; /* Yatayda tam genişlik */
+  background: linear-gradient(
+    135deg,
+    #eadcf8 0%,
+    #f6d8e8 35%,
+    #f7c9a9 70%,
+    #ffffff 100%
+  ); /* GRADIENT */
+
+  display: flex;
+  justify-content: center; /* YATAY ORTALAMA */
+  align-items: center; /* DİKEY ORTALAMA */
+  padding: 40px 0;
+}
+
+/*. 
+
+*/
