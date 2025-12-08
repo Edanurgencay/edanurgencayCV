@@ -1,0 +1,52 @@
+.download-button {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  margin-top: 20px;
+
+  background-color: transparent;
+  border: 1px solid #000000;
+  color: #000000; /* BEYAZ YAZI */
+
+  border-radius: 10px; /* Köşeler */
+  font-size: 16px;
+
+  cursor: pointer;
+  transition: all 0.2s ease; /* Hover için yumuşak animasyon */
+
+  text-decoration: none; /* Link kullanırsan alt çizgi olmasın */
+
+  gap: 10px; /* Icon + text arası boşluk */
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.3); /* Yumuşak ve derin gölge */
+  backdrop-filter: blur(8px); /* hafif blur → havada durma hissi */
+}
+
+/* Hover efekti */
+.download-button:hover {
+  background: linear-gradient(
+    135deg,
+    #eadcf8 0%,
+    #f6d8e8 35%,
+    #f7c9a9 70%,
+    #ffffff 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(12px);
+  transform: translateY(-2px);
+}
+
+/* Aktif tıklama efekti */
+.download-button:active {
+  transform: translateY(0px);
+  background-color: rgba(255, 255, 255, 0.08);
+  opacity: 0.5;
+}
+
+/* Butondaki ikon */
+.download-button .icon {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+}

@@ -1,0 +1,25 @@
+.navbar-button {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  margin-top: 20px;
+  background-color: transparent;
+  color: black;
+}
+
+/* Hover efekti */
+.navbar-button:hover {
+  background-color: white;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(12px);
+  transform: translateY(-2px);
+}
+
+/* Aktif tıklama efekti */
+.navbar-button:active {
+  transform: translateY(0px);
+  background-color: rgba(255, 255, 255, 0.08);
+  opacity: 0.5;
+}

@@ -1,0 +1,20 @@
+.main-bg {
+  width: 100%;
+  min-height: 100%; /* sayfa uzadıkça uzar */
+
+  position: fixed; /* Scroll boyunca sabit durur */
+  top: 0;
+  left: 0;
+
+  z-index: 0;
+
+  background: linear-gradient(
+    135deg,
+    #eadcf8 0%,
+    #d8ace9 25%,
+    #f7c9a9 70%,
+    #c8f5ff 100%
+  );
+  background-size: cover;
+  background-attachment: fixed; /* Parallax hissi */
+}
